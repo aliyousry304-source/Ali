@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes">
+    <title>T2H | Session 2 – Killing Dead Air</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+        body { background: radial-gradient(circle at 10% 20%, #f8f9ff, #eef2fa); font-family: 'Inter', system-ui, sans-serif; padding: 1rem; line-height: 1.5; color: #121826; touch-action: manipulation; }
+        .master-container { max-width: 1280px; margin: 0 auto; background: rgba(255,255,255,0.92); border-radius: 3rem; box-shadow: 0 25px 50px -12px rgba(0,0,0,0.25); padding: 2rem 1.8rem; }
+        .t2h-brand { font-size: 1rem; letter-spacing: 2px; font-weight: 700; text-transform: uppercase; color: #1e3c72; border-bottom: 2px solid #f5b042; display: inline-block; padding: 0.4rem 1.2rem; background: #ffffffc9; border-radius: 20px; margin-bottom: 1rem; }
+        .session-title { text-align: center; margin: 0.75rem 0 1.5rem; }
+        .session-title h1 { font-size: 2.8rem; font-weight: 800; background: linear-gradient(135deg, #0b2b44, #2c5a7a, #e6a11e); background-clip: text; -webkit-background-clip: text; color: transparent; }
+        .session-title p { font-size: 1.1rem; color: #2c3e66; background: #ffffffaa; display: inline-block; padding: 0.2rem 1.5rem; border-radius: 40px; }
+        .card { background: white; border-radius: 2rem; padding: 1.8rem; margin-bottom: 2rem; box-shadow: 0 12px 24px -12px rgba(0,0,0,0.12); border: 1px solid rgba(245,176,66,0.3); }
+        .section-header { font-size: 1.8rem; font-weight: 700; margin-bottom: 1rem; border-left: 6px solid #f5b042; padding-left: 1rem; color: #1e3c72; }
+        .badge { background: #f5b04220; color: #c26f1a; border-radius: 50px; padding: 0.2rem 1rem; font-size: 0.8rem; display: inline-block; margin: 0.5rem 0; }
+        .btn { background: linear-gradient(105deg, #1e3c72, #2b4c7a); border: none; color: white; font-weight: 600; padding: 0.9rem 1.5rem; border-radius: 60px; cursor: pointer; margin: 0.5rem 0.5rem 0 0; display: inline-block; text-align: center; touch-action: manipulation; }
+        .btn:active { transform: scale(0.96); }
+        .deep-explanation { background: #fef8e7; border-radius: 1.5rem; padding: 1.2rem; margin: 1rem 0; border-left: 4px solid #f5b042; }
+        .vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px,1fr)); gap: 1.5rem; margin: 1.5rem 0; }
+        .vocab-card { background: #fef9ef; border-radius: 1.5rem; padding: 1rem; border-left: 4px solid #f5b042; }
+        .vocab-word { font-weight: 800; font-size: 1.35rem; color: #1e3c72; }
+        textarea { width: 100%; padding: 12px 16px; border-radius: 28px; border: 1px solid #ccc; margin: 8px 0; font-family: inherit; }
+        .compare-box { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1rem 0; }
+        .weak { background: #ffe6e6; border-left: 4px solid #cc0000; padding: 1rem; border-radius: 1rem; flex: 1; }
+        .powerful { background: #e6ffe6; border-left: 4px solid #008000; padding: 1rem; border-radius: 1rem; flex: 1; }
+        @media (max-width: 640px) { .master-container { padding: 1.2rem; } .session-title h1 { font-size: 2rem; } .section-header { font-size: 1.5rem; } .btn { width: 100%; margin: 0.5rem 0; } .compare-box { flex-direction: column; } }
+        footer { text-align: center; font-size: 0.75rem; margin-top: 2rem; color: #5a6874; }
+    </style>
+</head>
+<body>
+<div class="master-container">
+    <div class="t2h-brand">⚡ T2H Materials</div>
+    <div class="session-title"><h1>SESSION 2 · KILLING “DEAD AIR”</h1><p>A2/B1 level · fill the silence with confidence</p></div>
+
+    <div class="card">
+        <div class="section-header">🎓 TEACHER INSIGHT</div>
+        <div class="deep-explanation">
+            <p><strong>Dead air</strong> = awkward silence or nervous sounds (“um”, “uh”, “like”). In a call center, it makes you sound unprepared and loses the customer’s trust. The solution is to use <strong>simple filler phrases</strong> as bridges while you think. This session gives you realistic A2/B1 vocabulary, natural filler phrases, and shows you how a weak call becomes a strong one.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="section-header">📖 Vocabulary (A2/B1 level)</div>
+        <div class="vocab-grid" id="vocabGrid"></div>
+        <div class="badge">💡 Use these words to sound more professional and precise.</div>
+    </div>
+
+    <div class="card">
+        <div class="section-header">🗣️ A2/B1 Filler Phrases (no more “um”)</div>
+        <div class="deep-explanation">
+            <ul style="margin-left: 1.5rem;">
+                <li>✅ “Let me check that for you.”</li>
+                <li>✅ “To answer your question…”</li>
+                <li>✅ “Just a moment, please.”</li>
+                <li>✅ “What I can do is…”</li>
+                <li>✅ “Thanks for waiting – I appreciate it.”</li>
+                <li>✅ “I see what you mean. Let me see…”</li>
+            </ul>
+            <p class="badge">🎯 Rule: Use one filler, then give the answer. Never stay silent longer than 2 seconds.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="section-header">⚖️ Weak vs Powerful – hear the difference (real human speech)</div>
+        <div class="compare-box">
+            <div class="weak">
+                <strong>❌ WEAK (full of dead air)</strong><br>
+                <em>Customer:</em> “Why was I charged twice this month?”<br>
+                <em>Agent:</em> “Umm… (pause) … hmm, I don’t know. Let me… uh… (long silence) … ask someone. Sorry.”<br>
+                <span class="badge" style="background:#ffcccc;">❌ Nervous, unclear, unprofessional</span>
+            </div>
+            <div class="powerful">
+                <strong>✅ POWERFUL (using filler phrases)</strong><br>
+                <em>Customer:</em> “Why was I charged twice this month?”<br>
+                <em>Agent:</em> “<strong>Let me check that for you.</strong> I need a moment to look at your account. <strong>To answer your question</strong>, I see an extra fee from last month. <strong>What I can do is</strong> remove it right now. <strong>Thanks for waiting</strong> – I’ve fixed it. You’ll see the credit in 24 hours.”<br>
+                <span class="badge" style="background:#ccffcc;">✅ Confident, clear, no dead air</span>
+            </div>
+        </div>
+        <p>Notice: the powerful version uses <strong>filler phrases</strong> to fill the silence and stay in control. The weak version has “um”, “uh”, and long pauses – that makes the customer lose trust immediately.</p>
+    </div>
+
+    <div class="card">
+        <div class="section-header">🎭 Roleplay – Fix the dead air (real situation)</div>
+        <p><strong>Scenario:</strong> You are an agent. The customer says: <em>“I don’t understand my bill. Can you explain it to me?”</em></p>
+        <p><strong>Your task:</strong> Say your answer aloud. Use at least 2 filler phrases + 1 vocabulary word from today. Then click below to see a natural model answer.</p>
+        <button class="btn" id="showRoleplayModel">🎭 Show Model Answer</button>
+        <div id="roleplayModel" style="margin-top:1rem; background:#fef9ef; border-radius:1rem; padding:1rem; display:none;"></div>
+    </div>
+
+    <div class="card">
+        <div class="section-header">📝 Homework – Kill your own dead air</div>
+        <p><strong>Task:</strong> Record a 60‑second voice note answering: <em>“Describe a time you solved a problem for someone.”</em> Listen back. Count every “um”, “uh”, or silence longer than 2 seconds. Then rewrite your answer using filler phrases and vocabulary from today. Write your improved script below.</p>
+        <textarea rows="4" placeholder="Write your improved script here..."></textarea>
+        <p class="badge">✅ Extra: Ask a friend to listen and tell you if you sound confident.</p>
+    </div>
+    <footer>© T2H Materials – Session 2: Killing Dead Air</footer>
+</div>
+
+<script>
+    // 8 unique A2/B1 vocabulary words (Session 2) – higher than A1, natural for call center
+    const vocab = [
+        { word: "Locate", def: "To find where something is", eg: "Let me locate your account details." },
+        { word: "Confirm", def: "To make sure something is true", eg: "I need to confirm your address first." },
+        { word: "Adjust", def: "To change something slightly", eg: "I will adjust the amount on your bill." },
+        { word: "Notify", def: "To tell someone officially", eg: "I will notify you when it’s done." },
+        { word: "Review", def: "To look at something again carefully", eg: "Let me review your payment history." },
+        { word: "Complete", def: "To finish something", eg: "I’ll complete the refund process now." },
+        { word: "Provide", def: "To give something to someone", eg: "Can you provide your account number?" },
+        { word: "Double-check", def: "To check again to be sure", eg: "Let me double-check the total for you." }
+    ];
+    const gridContainer = document.getElementById('vocabGrid');
+    if (gridContainer) {
+        gridContainer.innerHTML = vocab.map(v => `
+            <div class="vocab-card">
+                <div class="vocab-word">${v.word}</div>
+                <div>📘 ${v.def}</div>
+                <div class="example" style="background:#e9ecef; border-radius:16px; padding:8px; margin-top:8px;">“${v.eg}”</div>
+            </div>
+        `).join('');
+    }
+
+    document.getElementById('showRoleplayModel').onclick = () => {
+        document.getElementById('roleplayModel').innerHTML = `<strong>🎙️ Model Answer (natural, powerful version):</strong><br>
+        “<strong>Let me check that for you.</strong> I understand bills can be confusing. <strong>To answer your question</strong>, let me first <strong>locate</strong> your account. … <strong>Thanks for waiting</strong> – I see the charge is for this month’s service. <strong>What I can do is</strong> <strong>review</strong> each line with you. Does that <strong>help</strong>?”<br>
+        <span class="badge">✨ Uses 3 vocabulary words: locate, review, help + natural filler phrases.</span>`;
+        document.getElementById('roleplayModel').style.display = 'block';
+    };
+</script>
+</body>
+</html>
